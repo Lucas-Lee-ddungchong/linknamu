@@ -14,10 +14,10 @@ export type Profile = {
   links: LinkItem[];
 };
 
-// TODO: 소개와 링크는 예시입니다. 실제 내용으로 바꾸세요.
+// TODO: 링크는 예시입니다. 실제 내용으로 바꾸세요.
 export const profile: Profile = {
   name: "이승희",
-  bio: "한 줄 소개를 입력하세요",
+  bio: "영어 교육과 마케팅 현장에서 사람을 모으고 성장을 돕는 기획을 해왔습니다.",
   links: [
     { id: "blog", title: "블로그", url: "https://example.com/blog" },
     { id: "instagram", title: "Instagram", url: "https://www.instagram.com/" },
